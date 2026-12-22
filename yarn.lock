@@ -2502,15 +2502,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rjsf/core@npm:^6.11.0":
-  version: 6.11.0
-  resolution: "@rjsf/core@npm:6.11.0"
+"@rjsf/core@npm:^6.11.1":
+  version: 6.11.1
+  resolution: "@rjsf/core@npm:6.11.1"
   dependencies:
-    markdown-to-jsx: "npm:^9.8.2"
+    markdown-to-jsx: "npm:^9.10.3"
   peerDependencies:
-    "@rjsf/utils": ^6.11.0
+    "@rjsf/utils": ^6.11.1
     react: ">=18"
-  checksum: 10c0/a4bba78949c1a514c74a35e7db362a5f81256e9bc18ea5b076b0378173e4742b3981d3d60b7c1cde07aa041f01d5f811928a13cfde71b7c9f079ed1825cf9d84
+  checksum: 10c0/fefbcf452541f287c486f0a04ab4b7c9be3893342f3d69188033095670491c271f3ef96bc615c6a58cedac547b22c3036c315fbb16819d6324047df28c4c7af6
   languageName: node
   linkType: hard
 
@@ -7017,9 +7017,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"markdown-to-jsx@npm:^9.8.2":
-  version: 9.10.3
-  resolution: "markdown-to-jsx@npm:9.10.3"
+"markdown-to-jsx@npm:^9.10.3":
+  version: 9.12.0
+  resolution: "markdown-to-jsx@npm:9.12.0"
   peerDependencies:
     react: ">= 16.0.0"
     solid-js: ">=1.0.0"
@@ -7033,7 +7033,7 @@ __metadata:
       optional: true
     vue:
       optional: true
-  checksum: 10c0/c1d9db8cca16a72b56751e041396f7d475bbd9faa35e9b0f427046c5bc4e123690290d097b48d86ae1361fc5ed123fee568b2053c806dfa5d6e4c09bb35e9474
+  checksum: 10c0/b5018bbcd6d1202bb22743189b08405a9c6b67f518925e5e8147a5315371441b7a82774f7c6745c61c9fb7b4503990a65a92d526bfa048fa784f2d3f93d2bebb
   languageName: node
   linkType: hard
 
@@ -9729,7 +9729,7 @@ __metadata:
     "@refinedev/react-router": "npm:^2.0.4"
     "@refinedev/simple-rest": "npm:^6.0.1"
     "@rjsf/antd": "npm:^6.11.1"
-    "@rjsf/core": "npm:^6.11.0"
+    "@rjsf/core": "npm:^6.11.1"
     "@rjsf/utils": "npm:^6.11.0"
     "@rjsf/validator-ajv8": "npm:^6.11.0"
     "@tanstack/react-query": "npm:^5.105.0"
