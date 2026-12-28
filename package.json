@@ -21,7 +21,7 @@
     "@rjsf/validator-ajv8": "^6.11.1",
     "@tanstack/react-query": "^5.108.9",
     "antd": "^6.7.4",
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "axios-auth-refresh": "^5.0.2",
     "dayjs": "^1.11.23",
     "pretty-bytes": "^7.2.0",
